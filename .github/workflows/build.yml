@@ -7,6 +7,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -22,3 +24,11 @@ jobs:
         with:
           name: WakeUp-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish download link
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk WakeUp.apk
+          gh release create "v1.0.${{ github.run_number }}" WakeUp.apk \
+            --title "Wake Up v1.0.${{ github.run_number }}" \
+            --notes "Tap WakeUp.apk to download, then open it to install." --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
