@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="12dp">
+
+        <TimePicker
+            android:id="@+id/timePicker"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:timePickerMode="spinner" />
+
+        <TextView style="@style/FieldLabel" android:text="Label" />
+
+        <EditText
+            android:id="@+id/labelInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Wake up"
+            android:inputType="textCapSentences"
+            android:maxLength="40"
+            android:minHeight="48dp" />
+
+        <TextView style="@style/FieldLabel" android:text="Repeat (leave all off to ring once)" />
+
+        <LinearLayout
+            android:id="@+id/dayRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <TextView style="@style/FieldLabel" android:text="Song" />
+
+        <Button
+            android:id="@+id/songButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/card"
+            android:ellipsize="end"
+            android:gravity="center_vertical|start"
+            android:maxLines="1"
+            android:paddingHorizontal="16dp"
+            android:stateListAnimator="@null"
+            android:textAllCaps="false"
+            android:textColor="@color/ink"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/defaultSoundButton"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:text="Use default alarm sound"
+            android:textAllCaps="false"
+            android:textColor="@color/sun2" />
+
+        <TextView style="@style/FieldLabel" android:text="Fade in" />
+
+        <Spinner
+            android:id="@+id/fadeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView style="@style/FieldLabel" android:text="Snooze length" />
+
+        <Spinner
+            android:id="@+id/snoozeSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <Button
+            android:id="@+id/testButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/btn_sun"
+            android:stateListAnimator="@null"
+            android:text="Save and test it now"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#1C1120</color>
+    <color name="panel">#2A1A2F</color>
+    <color name="line">#3D2843</color>
+    <color name="ink">#FBE9E1</color>
+    <color name="mute">#B89BB0</color>
+    <color name="sun">#FF6B4A</color>
+    <color name="sun2">#FFB36B</color>
+    <color name="peach">#FFD9C4</color>
+    <color name="plum">#2B1736</color>
+    <color name="white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/plum</item>
+        <item name="android:colorPrimaryDark">@color/plum</item>
+        <item name="android:colorAccent">@color/sun</item>
+        <item name="android:statusBarColor">@color/plum</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:alertDialogTheme">@style/DialogTheme</item>
+    </style>
+
+    <style name="DialogTheme" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/sun2</item>
+        <item name="android:colorBackground">@color/panel</item>
+    </style>
+
+    <style name="RingTheme" parent="AppTheme">
+        <item name="android:windowBackground">@drawable/ring_bg</item>
+        <item name="android:statusBarColor">@color/sun2</item>
+        <item name="android:navigationBarColor">#7A2A4A</item>
+    </style>
+
+    <style name="FieldLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/mute</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- rays -->
+    <path
+        android:pathData="M54,30 L54,36 M38.4,42.4 L34.2,38.2 M69.6,42.4 L73.8,38.2 M33.3,50.5 L27.7,48.4 M74.7,50.5 L80.3,48.4"
+        android:strokeWidth="3"
+        android:strokeColor="#FFB36B"
+        android:strokeLineCap="round" />
+    <!-- half sun -->
+    <path
+        android:fillColor="#FFB36B"
+        android:pathData="M36,60 A18,18 0 0,1 72,60 Z" />
+    <!-- horizon -->
+    <path
+        android:fillColor="#FF6B4A"
+        android:pathData="M26,61 L82,61 L82,65 L26,65 Z" />
+    <path
+        android:fillColor="#B34A4A"
+        android:pathData="M36,70 L72,70 L72,73 L36,73 Z" />
+</vector>
